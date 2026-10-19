@@ -8,15 +8,12 @@ build/
 bin/
 
 # Environment variables & secrets
-.env
-.env.local
 *.env
 
 # Operating System & IDE files
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/
 *.swp
 *.log
 
@@ -24,3 +21,4 @@ Thumbs.db
 scratch/
 *.webm
 *.tmp
+config.bat
